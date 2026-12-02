@@ -1,3 +1,5 @@
+const WHATSAPP_NUMBER = '923218405690';
+
 // ================= 1. SIDE DRAWER (THREE LINES MENU) =================
 const menuToggle = document.getElementById('menuToggle');
 const sideDrawer = document.getElementById('sideDrawer');
@@ -75,7 +77,7 @@ function filterMenu(query) {
     const allSections = document.querySelectorAll('.menu-section');
 
     allSections.forEach(section => {
-        if (section.id === 'singer') {
+        if (section.id === 'singer' || section.id === 'reviews' || section.id === 'about') {
             const text = section.innerText.toLowerCase();
             section.style.display = (!query || text.includes(query)) ? 'block' : 'none';
             return;
@@ -145,7 +147,73 @@ scrollBtn.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
 });
 
-// ================= 5. CART & MODAL STATE =================
+// ================= 5. REVIEW SUBMISSION PROCESS (WHATSAPP + LIST) =================
+const reviewForm = document.getElementById('reviewForm');
+const reviewsList = document.getElementById('reviewsList');
+
+if (reviewForm && reviewsList) {
+    reviewForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById('reviewerName').value.trim();
+        const rating = document.getElementById('reviewRating').value;
+        const messageText = document.getElementById('reviewMessage').value.trim();
+
+        if (!name || !messageText) return;
+
+        const entry = document.createElement('div');
+        entry.className = 'review-entry';
+        entry.innerHTML = `
+            <div class="review-top">
+                <strong>${name}</strong>
+                <span class="review-stars"><i class="fas fa-star"></i> ${rating}</span>
+            </div>
+            <p>${messageText}</p>
+        `;
+        reviewsList.prepend(entry);
+
+        const waMessage = [
+            'Hello Gana Khana,',
+            'New Customer Review:',
+            `Name: ${name}`,
+            `Rating: ${rating}`,
+            `Review: ${messageText}`
+        ].join('\n');
+
+        window.open(`[https://wa.me/$](https://wa.me/$){WHATSAPP_NUMBER}?text=${encodeURIComponent(waMessage)}`, '_blank');
+        reviewForm.reset();
+    });
+}
+
+// ================= 6. COMPLAINT REGISTRATION PROCESS (WHATSAPP) =================
+const complaintForm = document.getElementById('complaintForm');
+
+if (complaintForm) {
+    complaintForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById('complainantName').value.trim();
+        const phone = document.getElementById('complainantPhone').value.trim();
+        const category = document.getElementById('complaintType').value;
+        const details = document.getElementById('complaintDetails').value.trim();
+
+        if (!name || !phone || !details) return;
+
+        const waMessage = [
+            'Hello Gana Khana Management,',
+            'I want to register a complaint:',
+            `Name: ${name}`,
+            `Contact: ${phone}`,
+            `Category: ${category}`,
+            `Details: ${details}`
+        ].join('\n');
+
+        window.open(`[https://wa.me/$](https://wa.me/$){WHATSAPP_NUMBER}?text=${encodeURIComponent(waMessage)}`, '_blank');
+        complaintForm.reset();
+    });
+}
+
+// ================= 7. CART & MODAL STATE (FOOD ITEMS ONLY) =================
 const DELIVERY_RATE_PER_KM = 50;
 
 const openCartBtn = document.getElementById('openCartBtn');
@@ -320,8 +388,8 @@ function renderCart() {
     });
 }
 
-// Open floating detail modal on food card click
-document.querySelectorAll('.food-card').forEach(card => {
+// Open floating detail modal ONLY for food menu cards
+document.querySelectorAll('.menu-section:not(#singer):not(#reviews):not(#about) .food-card').forEach(card => {
     card.addEventListener('click', (e) => {
         e.stopPropagation();
 
@@ -471,7 +539,7 @@ if (whatsappOrderBtn) {
             `Grand Total: Rs ${grandTotal}`
         ].join('\n');
 
-        const url = `https://wa.me/923218405690?text=${encodeURIComponent(message)}`;
+        const url = `[https://wa.me/$](https://wa.me/$){WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
         window.open(url, '_blank');
     });
 }
