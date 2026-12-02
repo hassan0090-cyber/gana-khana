@@ -3,37 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>گانا کھانا — gana khana</title>
+    <title>gana khana — Menu, Live Nights, Reviews & About</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="logo.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
-    <!-- Sticky Top Header & Category Bar Wrapper -->
+    <!-- STICKY HEADER & CATEGORY BAR -->
     <div class="sticky-wrapper">
         <header class="navbar">
-            <!-- Clickable Brand Area (Opening Hours Modal Trigger) -->
-            <div class="nav-left brand-trigger" id="hoursTrigger" title="Click to see Opening Hours">
+            <div class="nav-left brand-trigger" id="hoursTrigger" title="Click to view opening hours">
                 <img src="logo.png" alt="gana khana Logo" class="brand-logo">
                 <div class="brand-info">
                     <h1>gana khana</h1>
                     <span class="status-badge">
-                        <span class="dot"></span> Open Now • Rs 50/km Delivery <i class="fas fa-chevron-down hours-arrow"></i>
+                        <span class="dot"></span> Open Now • View Hours
+                        <i class="fas fa-chevron-down hours-arrow"></i>
                     </span>
                 </div>
             </div>
 
             <div class="nav-right">
-                <button class="cart-btn" id="openCartBtn" title="View Cart">
-                    <i class="fas fa-shopping-bag"></i>
+                <div class="search-box" id="searchBox">
+                    <input type="text" id="searchInput" class="search-input" placeholder="Search dishes...">
+                    <button type="button" id="searchBtn" class="icon-btn" title="Search">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+
+                <button type="button" id="openCartBtn" class="cart-btn" title="Open Order Cart">
+                    <i class="fas fa-shopping-cart"></i>
                     <span class="cart-badge" id="cartCount">0</span>
                 </button>
-                <div class="search-box" id="searchBox">
-                    <input type="text" class="search-input" id="searchInput" placeholder="Search item...">
-                    <button class="icon-btn" id="searchBtn" title="Search"><i class="fas fa-search"></i></button>
-                </div>
-                <button class="hamburger-btn" id="menuToggle" aria-label="Open Menu">
+
+                <button type="button" class="hamburger-btn" id="menuToggle" title="Open Menu">
                     <span></span>
                     <span></span>
                     <span></span>
@@ -41,41 +44,43 @@
             </div>
         </header>
 
-        <!-- Sticky Horizontal Category Bar -->
         <nav class="category-bar" id="categoryBar">
-            <a href="#burgers" class="cat-pill active"><img src="logo.png" alt=""> BURGERS</a>
-            <a href="#pizza" class="cat-pill"><img src="logo.png" alt=""> PIZZA'S</a>
-            <a href="#karahi" class="cat-pill"><img src="logo.png" alt=""> KARAHI</a>
-            <a href="#bbq" class="cat-pill"><img src="logo.png" alt=""> BBQ</a>
-            <a href="#appetizers" class="cat-pill"><img src="logo.png" alt=""> APPETIZERS</a>
-            <a href="#fries" class="cat-pill"><img src="logo.png" alt=""> FRIES</a>
-            <a href="#wings" class="cat-pill"><img src="logo.png" alt=""> WINGS</a>
-            <a href="#sandwich" class="cat-pill"><img src="logo.png" alt=""> SANDWICH</a>
-            <a href="#wrap" class="cat-pill"><img src="logo.png" alt=""> WRAP</a>
-            <a href="#pasta" class="cat-pill"><img src="logo.png" alt=""> PASTA'S</a>
-            <a href="#stakes" class="cat-pill"><img src="logo.png" alt=""> STAKES</a>
-            <a href="#chinese" class="cat-pill"><img src="logo.png" alt=""> CHINESE</a>
-            <a href="#roti-salad" class="cat-pill"><img src="logo.png" alt=""> ROTI / SALAD</a>
-            <a href="#tea" class="cat-pill"><img src="logo.png" alt=""> TEA</a>
-            <a href="#shakes" class="cat-pill"><img src="logo.png" alt=""> SHAKES</a>
-            <a href="#smoothies" class="cat-pill"><img src="logo.png" alt=""> SMOOTHIES</a>
-            <a href="#mocktails" class="cat-pill"><img src="logo.png" alt=""> MOCKTAILS</a>
-            <a href="#coffee" class="cat-pill"><img src="logo.png" alt=""> COFFEE</a>
-            <a href="#fish" class="cat-pill"><img src="logo.png" alt=""> FISH</a>
-            <a href="#dessert" class="cat-pill"><img src="logo.png" alt=""> DESERT</a>
-            <a href="#deals" class="cat-pill"><img src="logo.png" alt=""> DEALS</a>
+            <a href="#karahi" class="cat-pill active"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=120&q=80" alt=""> KARAHI</a>
+            <a href="#handi" class="cat-pill"><img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=120&q=80" alt=""> HANDI</a>
+            <a href="#bbq" class="cat-pill"><img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=120&q=80" alt=""> BBQ</a>
+            <a href="#burger" class="cat-pill"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=120&q=80" alt=""> BURGER</a>
+            <a href="#pizza" class="cat-pill"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=120&q=80" alt=""> PIZZA</a>
+            <a href="#shawarma" class="cat-pill"><img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=120&q=80" alt=""> SHAWARMA</a>
+            <a href="#pasta" class="cat-pill"><img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=120&q=80" alt=""> PASTA</a>
+            <a href="#chinese" class="cat-pill"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=120&q=80" alt=""> CHINESE</a>
+            <a href="#rice" class="cat-pill"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=120&q=80" alt=""> RICE</a>
+            <a href="#fastfood" class="cat-pill"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=120&q=80" alt=""> FAST FOOD</a>
+            <a href="#tandoor" class="cat-pill"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=120&q=80" alt=""> TANDOOR</a>
+            <a href="#salad" class="cat-pill"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=120&q=80" alt=""> SALAD</a>
+            <a href="#drinks" class="cat-pill"><img src="https://images.unsplash.com/photo-1554866585-cd94860890b7?w=120&q=80" alt=""> DRINKS</a>
+            <a href="#tea" class="cat-pill"><img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?w=120&q=80" alt=""> TEA</a>
+            <a href="#shakes" class="cat-pill"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=120&q=80" alt=""> SHAKES</a>
+            <a href="#smoothies" class="cat-pill"><img src="https://images.unsplash.com/photo-1505252585461-04db1eb84625?w=120&q=80" alt=""> SMOOTHIES</a>
+            <a href="#mocktails" class="cat-pill"><img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=120&q=80" alt=""> MOCKTAILS</a>
+            <a href="#coffee" class="cat-pill"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=120&q=80" alt=""> COFFEE</a>
+            <a href="#fish" class="cat-pill"><img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=120&q=80" alt=""> FISH</a>
+            <a href="#dessert" class="cat-pill"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=120&q=80" alt=""> DESSERT</a>
+            <a href="#deals" class="cat-pill"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=120&q=80" alt=""> DEALS</a>
+            <a href="#singer" class="cat-pill"><img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=120&q=80" alt=""> SINGER</a>
+            <a href="#reviews" class="cat-pill"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=120&q=80" alt=""> REVIEWS</a>
+            <a href="#about" class="cat-pill"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=120&q=80" alt=""> ABOUT</a>
         </nav>
     </div>
 
-    <!-- Opening Hours Modal -->
+    <!-- OPENING HOURS POPUP MODAL -->
     <div class="hours-overlay" id="hoursOverlay">
-        <div class="hours-modal" role="dialog" aria-modal="true" aria-labelledby="hoursModalTitle">
+        <div class="hours-modal">
             <div class="hours-modal-header">
                 <div>
-                    <h2 id="hoursModalTitle"><i class="far fa-clock"></i> Opening Hours</h2>
-                    <p>گانا کھانا — DHA Phase 5, Lahore</p>
+                    <h2><i class="far fa-clock"></i> Opening Hours</h2>
+                    <p>gana khana — DHA Phase 5, Lahore</p>
                 </div>
-                <button class="modal-close-btn" id="closeHoursModal" aria-label="Close">&times;</button>
+                <button type="button" class="modal-close-btn" id="closeHoursModal" aria-label="Close">&times;</button>
             </div>
             <ul class="hours-list" id="hoursList">
                 <li data-day="1"><span class="day-name">Monday</span><span class="day-time">12:00 PM – 2:00 AM</span></li>
@@ -87,398 +92,253 @@
                 <li data-day="0"><span class="day-name">Sunday</span><span class="day-time">12:00 PM – 2:00 AM</span></li>
             </ul>
             <div class="hours-modal-footer">
+                <span><i class="fas fa-motorcycle"></i> Delivery: Rs 50 / km</span>
                 <span><i class="fas fa-phone-alt"></i> 0321-8405690</span>
-                <span><i class="fas fa-motorcycle"></i> Rs 50 / km</span>
             </div>
         </div>
     </div>
 
-    <!-- Side Drawer Menu (Three Lines Menu) -->
+    <!-- SIDE DRAWER MENU (THREE LINES) -->
     <div class="sidebar-overlay" id="sidebarOverlay"></div>
     <aside class="side-drawer" id="sideDrawer">
         <div class="drawer-header">
             <img src="logo.png" alt="gana khana" class="drawer-logo">
-            <button class="close-btn" id="closeDrawer">&times;</button>
+            <button type="button" class="close-btn" id="closeDrawer">&times;</button>
         </div>
         <ul class="drawer-links">
-            <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#top"><i class="fas fa-home"></i> Home</a></li>
             <li><a href="#singer"><i class="fas fa-microphone-alt"></i> Singer</a></li>
-            <li><a href="#reviews"><i class="fas fa-star"></i> Reviews</a></li>
-            <li><a href="#about"><i class="fas fa-info-circle"></i> About Us</a></li>
+            <li><a href="#reviews"><i class="fas fa-star"></i> Review</a></li>
+            <li><a href="#about"><i class="fas fa-info-circle"></i> About</a></li>
         </ul>
     </aside>
 
-    <!-- Main Container -->
-    <main class="container" id="home">
+    <!-- MAIN CONTENT -->
+    <main class="container" id="top">
 
-        <!-- Hero Banner -->
-        <section class="hero-banner">
-            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1200&q=80" alt="gana khana Banner" loading="lazy">
-        </section>
+        <!-- HERO BANNER -->
+        <div class="hero-banner">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&q=80" alt="gana khana Banner">
+        </div>
 
-        <!-- 1. BURGERS -->
-        <section id="burgers" class="menu-section">
-            <div class="section-banner">
-                <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
-                <div class="banner-divider"></div>
-                <h2 class="banner-title">BURGERS</h2>
-                <div class="banner-right"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&q=80" alt="Burgers" loading="lazy"></div>
-            </div>
-            <div class="food-grid">
-                <div class="food-card" data-time="15 - 20 mins" data-used="Stuffed chicken patty, soft bun, cheese slice, fresh veggies, house sauce">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&q=80" alt="Stuffed Chicken Burger" loading="lazy"></div>
-                    <div class="card-body">
-                        <h3>Stuffed Chicken Burger</h3>
-                        <p>Crispy stuffed chicken burger with rich filling.</p>
-                        <span class="price">Rs 999</span>
-                    </div>
-                </div>
-                <div class="food-card" data-time="15 - 20 mins" data-used="Grilled chicken or beef patty, toasted bun, lettuce, tomato, special mayo">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=500&q=80" alt="Grill Burger" loading="lazy"></div>
-                    <div class="card-body">
-                        <h3>Grill Burger</h3>
-                        <p>Chicken: Rs 699 | Beef: Rs 949</p>
-                        <span class="price">Rs 699 / 949</span>
-                    </div>
-                </div>
-                <div class="food-card" data-time="15 - 20 mins" data-used="Sauteed mushrooms, chicken or beef patty, cheese, creamy sauce, bun">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=500&q=80" alt="Mushroom Burger" loading="lazy"></div>
-                    <div class="card-body">
-                        <h3>Mushroom Burger</h3>
-                        <p>Chicken: Rs 699 | Beef: Rs 949</p>
-                        <span class="price">Rs 699 / 949</span>
-                    </div>
-                </div>
-                <div class="food-card" data-time="15 - 20 mins" data-used="Spicy jalapenos, chicken or beef patty, cheese, spicy mayo, soft bun">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=500&q=80" alt="Jalapeno Burger" loading="lazy"></div>
-                    <div class="card-body">
-                        <h3>Jalapeno Burger</h3>
-                        <p>Chicken: Rs 699 | Beef: Rs 949</p>
-                        <span class="price">Rs 699 / 949</span>
-                    </div>
-                </div>
-                <div class="food-card" data-time="15 - 20 mins" data-used="Smoky BBQ sauce, chicken or beef patty, onions, fresh greens, bun">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=500&q=80" alt="BBQ Burger" loading="lazy"></div>
-                    <div class="card-body">
-                        <h3>BBQ Burger</h3>
-                        <p>Chicken: Rs 699 | Beef: Rs 949</p>
-                        <span class="price">Rs 699 / 949</span>
-                    </div>
-                </div>
-                <div class="food-card" data-time="12 - 18 mins" data-used="Crispy fried chicken fillet, sesame bun, iceberg lettuce, creamy mayo">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=500&q=80" alt="Zinger Burger" loading="lazy"></div>
-                    <div class="card-body">
-                        <h3>Zinger Burger</h3>
-                        <p>Crispy golden fried chicken zinger burger.</p>
-                        <span class="price">Rs 649</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 2. PIZZA'S -->
-        <section id="pizza" class="menu-section">
-            <div class="section-banner">
-                <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
-                <div class="banner-divider"></div>
-                <h2 class="banner-title">PIZZA'S (S / M / L)</h2>
-                <div class="banner-right"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&q=80" alt="Pizza" loading="lazy"></div>
-            </div>
-            <div class="food-grid">
-                <div class="food-card" data-time="20 - 25 mins" data-used="Fresh dough, pizza sauce, mozzarella cheese, chicken tikka chunks, onions">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&q=80" alt="Tikka Pizza" loading="lazy"></div>
-                    <div class="card-body"><h3>Tikka Pizza</h3><p>S: 699 | M: 1149 | L: 1799</p><span class="price">Rs 699 / 1149 / 1799</span></div>
-                </div>
-                <div class="food-card" data-time="20 - 25 mins" data-used="Fresh dough, fajita spiced chicken, capsicum, onions, olives, cheese">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&q=80" alt="Fajita Pizza" loading="lazy"></div>
-                    <div class="card-body"><h3>Fajita Pizza</h3><p>S: 699 | M: 1149 | L: 1799</p><span class="price">Rs 699 / 1149 / 1799</span></div>
-                </div>
-                <div class="food-card" data-time="20 - 25 mins" data-used="Chicken chunks, vegetables, olives, mushrooms, rich mozzarella cheese">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=500&q=80" alt="Supreme Pizza" loading="lazy"></div>
-                    <div class="card-body"><h3>Supreme Pizza</h3><p>S: 699 | M: 1149 | L: 1799</p><span class="price">Rs 699 / 1149 / 1799</span></div>
-                </div>
-                <div class="food-card" data-time="20 - 25 mins" data-used="gana khana special toppings, marinated chicken, cheese, signature sauce">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=500&q=80" alt="GK Special Pizza" loading="lazy"></div>
-                    <div class="card-body"><h3>GK Special Pizza</h3><p>S: 749 | M: 1249 | L: 1899</p><span class="price">Rs 749 / 1249 / 1899</span></div>
-                </div>
-                <div class="food-card" data-time="20 - 25 mins" data-used="Creamy malai boti chicken, cheese blend, herbs, baked crust">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1588315029754-2dd089d39a1a?w=500&q=80" alt="Malai Boti Pizza" loading="lazy"></div>
-                    <div class="card-body"><h3>Malai Boti Pizza</h3><p>S: 749 | M: 1249 | L: 1899</p><span class="price">Rs 749 / 1249 / 1899</span></div>
-                </div>
-                <div class="food-card" data-time="22 - 28 mins" data-used="Stuffed crown crust, cheese, chicken toppings, savory pizza sauce">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?w=500&q=80" alt="Crown Crust Pizza" loading="lazy"></div>
-                    <div class="card-body"><h3>Crown Crust Pizza</h3><p>S: 749 | M: 1299 | L: 1899</p><span class="price">Rs 749 / 1299 / 1899</span></div>
-                </div>
-                <div class="food-card" data-time="18 - 22 mins" data-used="Extra mozzarella and cheddar cheese blend, classic tomato sauce">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1541745537411-b8046dc6d66c?w=500&q=80" alt="Cheese Lover Pizza" loading="lazy"></div>
-                    <div class="card-body"><h3>Cheese Lover Pizza</h3><p>S: 699 | M: 1149 | L: 1799</p><span class="price">Rs 699 / 1149 / 1799</span></div>
-                </div>
-                <div class="food-card" data-time="20 - 25 mins" data-used="Loaded chicken chunks, spicy & creamy flavors, mozzarella cheese">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=500&q=80" alt="Chicken Lover Pizza" loading="lazy"></div>
-                    <div class="card-body"><h3>Chicken Lover Pizza</h3><p>S: 749 | M: 1249 | L: 1899</p><span class="price">Rs 749 / 1249 / 1899</span></div>
-                </div>
-                <div class="food-card" data-time="22 - 28 mins" data-used="Kabab-filled crust, spiced chicken, onions, capsicum, cheese">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?w=500&q=80" alt="Kabab Crust Pizza" loading="lazy"></div>
-                    <div class="card-body"><h3>Kabab Crust Pizza</h3><p>S: 749 | M: 1249 | L: 1899</p><span class="price">Rs 749 / 1249 / 1899</span></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 3. KARAHI -->
+        <!-- 1. KARAHI -->
         <section id="karahi" class="menu-section">
             <div class="section-banner">
                 <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
                 <div class="banner-divider"></div>
-                <h2 class="banner-title">KARAHI (H / F)</h2>
-                <div class="banner-right"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500&q=80" alt="Karahi" loading="lazy"></div>
+                <h2 class="banner-title">KARAHI</h2>
+                <div class="banner-right"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=500&q=80" alt="Karahi" loading="lazy"></div>
             </div>
             <div class="food-grid">
-                <div class="food-card" data-time="25 - 35 mins" data-used="Fresh chicken, tomatoes, ginger, green chillies, traditional karahi spices">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500&q=80" alt="Chicken Karahi" loading="lazy"></div>
-                    <div class="card-body"><h3>Chicken Karahi</h3><p>Half: Rs 1499 | Full: Rs 2799</p><span class="price">Rs 1499 / 2799</span></div>
-                </div>
-                <div class="food-card" data-time="25 - 35 mins" data-used="Chicken, yogurt, cream, black pepper, white karahi masala, ginger">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=500&q=80" alt="White Karahi" loading="lazy"></div>
-                    <div class="card-body"><h3>White Karahi</h3><p>Half: Rs 1599 | Full: Rs 2899</p><span class="price">Rs 1599 / 2899</span></div>
-                </div>
-                <div class="food-card" data-time="25 - 30 mins" data-used="Boneless chicken cubes, rich gravy, cream, aromatic spices">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500&q=80" alt="Boneless Handi" loading="lazy"></div>
-                    <div class="card-body"><h3>Boneless Handi</h3><p>Half: Rs 1599 | Full: Rs 2899</p><span class="price">Rs 1599 / 2899</span></div>
-                </div>
-                <div class="food-card" data-time="25 - 30 mins" data-used="Boneless chicken, silky white cream gravy, black pepper, butter">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=500&q=80" alt="White Handi" loading="lazy"></div>
-                    <div class="card-body"><h3>White Handi</h3><p>Half: Rs 1599 | Full: Rs 2899</p><span class="price">Rs 1599 / 2899</span></div>
-                </div>
-                <div class="food-card" data-time="30 - 40 mins" data-used="Tender mutton, fresh tomatoes, ginger juliennes, green chillies, spices">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1545247181-516773cae754?w=500&q=80" alt="Mutton Karahi" loading="lazy"></div>
-                    <div class="card-body"><h3>Mutton Karahi</h3><p>Half: Rs 2549 | Full: Rs 4549</p><span class="price">Rs 2549 / 4549</span></div>
-                </div>
-                <div class="food-card" data-time="30 - 40 mins" data-used="Tender mutton, white cream gravy, yogurt, crushed black pepper">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=500&q=80" alt="Mutton White Karahi" loading="lazy"></div>
-                    <div class="card-body"><h3>Mutton White Karahi</h3><p>Half: Rs 2649 | Full: Rs 4649</p><span class="price">Rs 2649 / 4649</span></div>
-                </div>
+                <div class="food-card" data-time="25 - 35 mins" data-used="Fresh chicken, tomatoes, green chilies, ginger, garlic, traditional karahi spices"><div class="card-img"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=500&q=80" alt="Chicken Karahi" loading="lazy"></div><div class="card-body"><h3>Chicken Karahi</h3><p>Half Rs 1599 | Full Rs 3199</p><span class="price">Rs 1599 / 3199</span></div></div>
+                <div class="food-card" data-time="25 - 35 mins" data-used="Chicken, black pepper, yogurt, green chilies, butter, ginger"><div class="card-img"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500&q=80" alt="Chicken Kali Mirch" loading="lazy"></div><div class="card-body"><h3>Chicken Kali Mirch</h3><p>Half Rs 1599 | Full Rs 3199</p><span class="price">Rs 1599 / 3199</span></div></div>
+                <div class="food-card" data-time="25 - 35 mins" data-used="Chicken, fresh cream, butter, mild spices, green chilies"><div class="card-img"><img src="https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=500&q=80" alt="Chicken White Karahi" loading="lazy"></div><div class="card-body"><h3>Chicken White Karahi</h3><p>Half Rs 1699 | Full Rs 3399</p><span class="price">Rs 1699 / 3399</span></div></div>
+                <div class="food-card" data-time="35 - 45 mins" data-used="Mutton, tomatoes, ginger juliennes, green chilies, karahi masala"><div class="card-img"><img src="https://images.unsplash.com/photo-1545241047-6083a3684587?w=500&q=80" alt="Mutton Karahi" loading="lazy"></div><div class="card-body"><h3>Mutton Karahi</h3><p>Half Rs 2499 | Full Rs 4999</p><span class="price">Rs 2499 / 4999</span></div></div>
+                <div class="food-card" data-time="35 - 45 mins" data-used="Mutton, crushed black pepper, ginger, garlic, ghee"><div class="card-img"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=500&q=80" alt="Mutton Kali Mirch" loading="lazy"></div><div class="card-body"><h3>Mutton Kali Mirch</h3><p>Half Rs 2499 | Full Rs 4999</p><span class="price">Rs 2499 / 4999</span></div></div>
+                <div class="food-card" data-time="35 - 45 mins" data-used="Mutton, fresh cream, yogurt, white pepper, cardamom"><div class="card-img"><img src="https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=500&q=80" alt="Mutton White Karahi" loading="lazy"></div><div class="card-body"><h3>Mutton White Karahi</h3><p>Half Rs 2699 | Full Rs 5399</p><span class="price">Rs 2699 / 5399</span></div></div>
             </div>
         </section>
 
-        <!-- 4. BBQ -->
+        <!-- 2. HANDI -->
+        <section id="handi" class="menu-section">
+            <div class="section-banner">
+                <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
+                <div class="banner-divider"></div>
+                <h2 class="banner-title">HANDI</h2>
+                <div class="banner-right"><img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500&q=80" alt="Handi" loading="lazy"></div>
+            </div>
+            <div class="food-grid">
+                <div class="food-card" data-time="20 - 30 mins" data-used="Boneless chicken, fresh cream, butter, mild spices, green chilies"><div class="card-img"><img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500&q=80" alt="Chicken Makhani Handi" loading="lazy"></div><div class="card-body"><h3>Chicken Makhani Handi</h3><p>Small Rs 1399 | Full Rs 2599</p><span class="price">Rs 1399 / 2599</span></div></div>
+                <div class="food-card" data-time="20 - 30 mins" data-used="Boneless chicken, rich tomato & cream gravy, fenugreek, butter"><div class="card-img"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500&q=80" alt="Chicken Mughlai Handi" loading="lazy"></div><div class="card-body"><h3>Chicken Mughlai Handi</h3><p>Small Rs 1399 | Full Rs 2599</p><span class="price">Rs 1399 / 2599</span></div></div>
+                <div class="food-card" data-time="20 - 30 mins" data-used="Boneless chicken, yogurt, cream, crushed black pepper, ginger"><div class="card-img"><img src="https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=500&q=80" alt="Chicken White Handi" loading="lazy"></div><div class="card-body"><h3>Chicken White Handi</h3><p>Small Rs 1399 | Full Rs 2599</p><span class="price">Rs 1399 / 2599</span></div></div>
+                <div class="food-card" data-time="20 - 30 mins" data-used="Boneless chicken, roasted cumin, coriander, tomatoes, green chilies"><div class="card-img"><img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500&q=80" alt="Chicken Green Handi" loading="lazy"></div><div class="card-body"><h3>Chicken Green Handi</h3><p>Small Rs 1399 | Full Rs 2599</p><span class="price">Rs 1399 / 2599</span></div></div>
+                <div class="food-card" data-time="20 - 30 mins" data-used="Boneless chicken, fresh coriander & mint paste, yogurt, spices"><div class="card-img"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500&q=80" alt="Chicken Haryali Handi" loading="lazy"></div><div class="card-body"><h3>Chicken Haryali Handi</h3><p>Small Rs 1399 | Full Rs 2599</p><span class="price">Rs 1399 / 2599</span></div></div>
+                <div class="food-card" data-time="20 - 30 mins" data-used="Boneless chicken, cream, cheese blend, mild white spices"><div class="card-img"><img src="https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=500&q=80" alt="Chicken Cheese Handi" loading="lazy"></div><div class="card-body"><h3>Chicken Cheese Handi</h3><p>Small Rs 1599 | Full Rs 2999</p><span class="price">Rs 1599 / 2999</span></div></div>
+                <div class="food-card" data-time="20 - 30 mins" data-used="Chargrilled chicken pieces, creamy spiced gravy, smoky herbs"><div class="card-img"><img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500&q=80" alt="Chicken Reshmi Handi" loading="lazy"></div><div class="card-body"><h3>Chicken Reshmi Handi</h3><p>Small Rs 1599 | Full Rs 2999</p><span class="price">Rs 1599 / 2999</span></div></div>
+                <div class="food-card" data-time="20 - 30 mins" data-used="Boneless chicken, bell peppers, onions, tomatoes, kadai spices"><div class="card-img"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500&q=80" alt="Chicken Jalfrezi Handi" loading="lazy"></div><div class="card-body"><h3>Chicken Jalfrezi Handi</h3><p>Small Rs 1399 | Full Rs 2599</p><span class="price">Rs 1399 / 2599</span></div></div>
+            </div>
+        </section>
+
+        <!-- 3. BBQ -->
         <section id="bbq" class="menu-section">
             <div class="section-banner">
                 <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
                 <div class="banner-divider"></div>
                 <h2 class="banner-title">BBQ</h2>
-                <div class="banner-right"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=500&q=80" alt="BBQ" loading="lazy"></div>
+                <div class="banner-right"><img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=500&q=80" alt="BBQ" loading="lazy"></div>
             </div>
             <div class="food-grid">
-                <div class="food-card" data-time="20 - 25 mins" data-used="Charcoal grilled chicken tikka marinated in traditional spices">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=500&q=80" alt="Chicken Tikka" loading="lazy"></div>
-                    <div class="card-body"><h3>Chicken Tikka</h3><p>6 Pcs: Rs 699 | 12 Pcs: Rs 1299</p><span class="price">Rs 699 / 1299</span></div>
-                </div>
-                <div class="food-card" data-time="20 - 25 mins" data-used="Creamy malai marinated boneless boti grilled over charcoal">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=500&q=80" alt="Malai Boti" loading="lazy"></div>
-                    <div class="card-body"><h3>Malai Boti</h3><p>6 Pcs: Rs 699 | 12 Pcs: Rs 1449</p><span class="price">Rs 699 / 1449</span></div>
-                </div>
-                <div class="food-card" data-time="20 - 25 mins" data-used="Afghani style spiced boti cubes with mild creamy marinade">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500&q=80" alt="Afghani Boti" loading="lazy"></div>
-                    <div class="card-body"><h3>Afghani Boti</h3><p>6 Pcs: Rs 699 | 12 Pcs: Rs 1299</p><span class="price">Rs 699 / 1299</span></div>
-                </div>
-                <div class="food-card" data-time="20 - 25 mins" data-used="Rich Behari masala marinated chicken boti, smoky grilled">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=500&q=80" alt="Behari Boti" loading="lazy"></div>
-                    <div class="card-body"><h3>Behari Boti</h3><p>6 Pcs: Rs 699 | 12 Pcs: Rs 1299</p><span class="price">Rs 699 / 1299</span></div>
-                </div>
-                <div class="food-card" data-time="20 - 25 mins" data-used="Skewered spiced boti grilled with herbs and aromatic BBQ masala">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=500&q=80" alt="Sheesh Tok Boti" loading="lazy"></div>
-                    <div class="card-body"><h3>Sheesh Tok Boti</h3><p>6 Pcs: Rs 699 | 12 Pcs: Rs 1299</p><span class="price">Rs 699 / 1299</span></div>
-                </div>
-                <div class="food-card" data-time="20 - 25 mins" data-used="Cheese-infused boti pieces grilled to juicy perfection">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1532636875304-0c89119d9b4d?w=500&q=80" alt="Cheese Boti" loading="lazy"></div>
-                    <div class="card-body"><h3>Cheese Boti</h3><p>6 Pcs: Rs 749 | 12 Pcs: Rs 1349</p><span class="price">Rs 749 / 1349</span></div>
-                </div>
-                <div class="food-card" data-time="18 - 22 mins" data-used="Minced chicken, fresh herbs, coriander, green chillies, BBQ spices">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=500&q=80" alt="Chicken Kabab" loading="lazy"></div>
-                    <div class="card-body"><h3>Chicken Kabab</h3><p>2 Pcs: Rs 499 | 4 Pcs: Rs 999</p><span class="price">Rs 499 / 999</span></div>
-                </div>
-                <div class="food-card" data-time="18 - 22 mins" data-used="Behari spiced minced meat kababs grilled over charcoal">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500&q=80" alt="Behari Kabab" loading="lazy"></div>
-                    <div class="card-body"><h3>Behari Kabab</h3><p>2 Pcs: Rs 499 | 4 Pcs: Rs 999</p><span class="price">Rs 499 / 999</span></div>
-                </div>
-                <div class="food-card" data-time="18 - 22 mins" data-used="Spiced kabab with melted cheese core and fresh herbs">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=500&q=80" alt="Cheese Kabab" loading="lazy"></div>
-                    <div class="card-body"><h3>Cheese Kabab</h3><p>2 Pcs: Rs 549 | 4 Pcs: Rs 999</p><span class="price">Rs 549 / 999</span></div>
-                </div>
-                <div class="food-card" data-time="20 - 25 mins" data-used="Chicken leg piece marinated in spicy tikka masala and grilled">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=500&q=80" alt="Leg Piece Tikka" loading="lazy"></div>
-                    <div class="card-body"><h3>Leg Piece Tikka</h3><p>Spicy grilled chicken leg piece.</p><span class="price">Rs 699</span></div>
-                </div>
-                <div class="food-card" data-time="20 - 25 mins" data-used="Chicken leg piece marinated in creamy malai seasoning">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1532636875304-0c89119d9b4d?w=500&q=80" alt="Leg Piece Malai" loading="lazy"></div>
-                    <div class="card-body"><h3>Leg Piece Malai</h3><p>Creamy malai grilled chicken leg piece.</p><span class="price">Rs 699</span></div>
-                </div>
-                <div class="food-card" data-time="20 - 25 mins" data-used="Juicy chicken chest piece with spicy tikka marinade">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=500&q=80" alt="Chest Piece Tikka" loading="lazy"></div>
-                    <div class="card-body"><h3>Chest Piece Tikka</h3><p>Juicy grilled chicken chest piece tikka.</p><span class="price">Rs 799</span></div>
-                </div>
-                <div class="food-card" data-time="20 - 25 mins" data-used="Chicken chest piece in rich malai cream marinade">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=500&q=80" alt="Chest Piece Malai" loading="lazy"></div>
-                    <div class="card-body"><h3>Chest Piece Malai</h3><p>Rich creamy malai chest piece.</p><span class="price">Rs 849</span></div>
-                </div>
+                <div class="food-card" data-time="20 - 25 mins" data-used="Chicken cubes, yogurt, tikka spices, lemon juice, grilled"><div class="card-img"><img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=500&q=80" alt="Chicken Tikka Boti" loading="lazy"></div><div class="card-body"><h3>Chicken Tikka Boti</h3><p>8 Pcs charcoal grilled tikka boti.</p><span class="price">Rs 899</span></div></div>
+                <div class="food-card" data-time="20 - 25 mins" data-used="Boneless chicken, fresh cream, malai marinade, mild spices"><div class="card-img"><img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=500&q=80" alt="Chicken Malai Boti" loading="lazy"></div><div class="card-body"><h3>Chicken Malai Boti</h3><p>8 Pcs creamy grilled malai boti.</p><span class="price">Rs 999</span></div></div>
+                <div class="food-card" data-time="20 - 25 mins" data-used="Minced chicken, herbs, green chilies, onions, grilled skewers"><div class="card-img"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=500&q=80" alt="Chicken Kabab" loading="lazy"></div><div class="card-body"><h3>Chicken Kabab</h3><p>4 Pcs spiced grilled chicken kabab.</p><span class="price">Rs 849</span></div></div>
+                <div class="food-card" data-time="20 - 25 mins" data-used="Minced beef, traditional spices, herbs, chargrilled"><div class="card-img"><img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=500&q=80" alt="Beef Kabab" loading="lazy"></div><div class="card-body"><h3>Beef Kabab</h3><p>4 Pcs smoky grilled beef kabab.</p><span class="price">Rs 899</span></div></div>
+                <div class="food-card" data-time="20 - 25 mins" data-used="Chicken cubes, mint, coriander, green chili marinade, grilled"><div class="card-img"><img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=500&q=80" alt="Green Boti" loading="lazy"></div><div class="card-body"><h3>Green Boti</h3><p>8 Pcs fresh herb & mint boti.</p><span class="price">Rs 949</span></div></div>
+                <div class="food-card" data-time="20 - 25 mins" data-used="Tender chicken chunks, cashew/cream & cheese marinade"><div class="card-img"><img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=500&q=80" alt="Reshmi Boti" loading="lazy"></div><div class="card-body"><h3>Reshmi Boti</h3><p>8 Pcs tender & silky reshmi boti.</p><span class="price">Rs 999</span></div></div>
+                <div class="food-card" data-time="25 - 30 mins" data-used="Chicken piece, spicy tikka masala marinade, charcoal roasted"><div class="card-img"><img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=500&q=80" alt="Chicken Tikka" loading="lazy"></div><div class="card-body"><h3>Chicken Tikka</h3><p>Chest Rs 649 | Leg Rs 599</p><span class="price">Rs 599 / 649</span></div></div>
             </div>
         </section>
 
-        <!-- 5. APPETIZERS -->
-        <section id="appetizers" class="menu-section">
+        <!-- 4. BURGER -->
+        <section id="burger" class="menu-section">
             <div class="section-banner">
                 <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
                 <div class="banner-divider"></div>
-                <h2 class="banner-title">APPETIZER'S</h2>
-                <div class="banner-right"><img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=500&q=80" alt="Appetizers" loading="lazy"></div>
+                <h2 class="banner-title">BURGER</h2>
+                <div class="banner-right"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&q=80" alt="Burger" loading="lazy"></div>
             </div>
             <div class="food-grid">
-                <div class="food-card" data-time="12 - 18 mins" data-used="Crispy chicken bites, spicy dynamite glaze, sesame seeds, spring onion">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=500&q=80" alt="Dynamite Chicken" loading="lazy"></div>
-                    <div class="card-body"><h3>Dynamite Chicken (6 Pcs)</h3><p>Crispy chicken tossed in spicy dynamite sauce.</p><span class="price">Rs 649</span></div>
-                </div>
-                <div class="food-card" data-time="12 - 18 mins" data-used="Golden breaded chicken strips, seasoning, dipping sauce">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1562967914-608f82629710?w=500&q=80" alt="Chicken Tender" loading="lazy"></div>
-                    <div class="card-body"><h3>Chicken Tender (6 Pcs)</h3><p>Golden crispy chicken tenders.</p><span class="price">Rs 699</span></div>
-                </div>
-                <div class="food-card" data-time="10 - 15 mins" data-used="Freshly simmered soup stock, chicken, vegetables, mild seasoning">
-                    <div class="card-img"><img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=500&q=80" alt="Soup of the Day" loading="lazy"></div>
-                    <div class="card-body"><h3>Soup of the Day (S / F)</h3><p>Small: Rs 499 | Full: Rs 1499</p><span class="price">Rs 499 / 1499</span></div>
-                </div>
+                <div class="food-card" data-time="12 - 18 mins" data-used="Crispy chicken thigh, lettuce, mayo, toasted sesame bun"><div class="card-img"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&q=80" alt="Zinger Burger" loading="lazy"></div><div class="card-body"><h3>Zinger Burger</h3><p>Crispy fried chicken burger.</p><span class="price">Rs 599</span></div></div>
+                <div class="food-card" data-time="12 - 18 mins" data-used="Grilled chicken fillet, special sauce, lettuce, soft bun"><div class="card-img"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=500&q=80" alt="Grilled Burger" loading="lazy"></div><div class="card-body"><h3>Grilled Burger</h3><p>Juicy grilled chicken burger.</p><span class="price">Rs 599</span></div></div>
+                <div class="food-card" data-time="15 - 20 mins" data-used="Crispy chicken zinger, melted cheese slice, sauce, bun"><div class="card-img"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&q=80" alt="Cheese Zinger Burger" loading="lazy"></div><div class="card-body"><h3>Cheese Zinger Burger</h3><p>Crispy zinger topped with cheese.</p><span class="price">Rs 649</span></div></div>
+                <div class="food-card" data-time="15 - 20 mins" data-used="Chargrilled chicken fillet, melted cheese, herbs, bun"><div class="card-img"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=500&q=80" alt="Cheese Grilled Burger" loading="lazy"></div><div class="card-body"><h3>Cheese Grilled Burger</h3><p>Grilled chicken with melted cheese.</p><span class="price">Rs 649</span></div></div>
+                <div class="food-card" data-time="15 - 20 mins" data-used="Chicken patty, egg, cheese, crispy fillet, burger bun"><div class="card-img"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&q=80" alt="Gana Khana Special Burger" loading="lazy"></div><div class="card-body"><h3>Gana Khana Special Burger</h3><p>House special loaded burger.</p><span class="price">Rs 799</span></div></div>
             </div>
         </section>
 
-        <!-- 6. FRIES -->
-        <section id="fries" class="menu-section">
+        <!-- 5. PIZZA -->
+        <section id="pizza" class="menu-section">
             <div class="section-banner">
                 <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
                 <div class="banner-divider"></div>
-                <h2 class="banner-title">FRIES</h2>
-                <div class="banner-right"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500&q=80" alt="Fries" loading="lazy"></div>
+                <h2 class="banner-title">PIZZA</h2>
+                <div class="banner-right"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&q=80" alt="Pizza" loading="lazy"></div>
             </div>
             <div class="food-grid">
-                <div class="food-card" data-time="8 - 12 mins" data-used="Crispy potato fries, salt"><div class="card-img"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500&q=80" alt="Plain Fries" loading="lazy"></div><div class="card-body"><h3>Plain Fries</h3><p>Classic crispy salted fries.</p><span class="price">Rs 499</span></div></div>
-                <div class="food-card" data-time="8 - 12 mins" data-used="Crispy potato fries, chaat/masala spice blend"><div class="card-img"><img src="https://images.unsplash.com/photo-1630384060421-cb20aed8e077?w=500&q=80" alt="Masala Fries" loading="lazy"></div><div class="card-body"><h3>Masala Fries</h3><p>Spiced masala seasoned fries.</p><span class="price">Rs 529</span></div></div>
-                <div class="food-card" data-time="10 - 14 mins" data-used="Crispy fries, garlic mayo drizzle, herbs"><div class="card-img"><img src="https://images.unsplash.com/photo-1585109649139-366815a0d713?w=500&q=80" alt="Garlic Mayo Fries" loading="lazy"></div><div class="card-body"><h3>Garlic Mayo Fries</h3><p>Fries topped with creamy garlic mayo.</p><span class="price">Rs 599</span></div></div>
-                <div class="food-card" data-time="12 - 18 mins" data-used="Fries, chicken chunks, melted cheese, special sauces, jalapenos"><div class="card-img"><img src="https://images.unsplash.com/photo-1518013431117-eb1465fa5752?w=500&q=80" alt="Loaded Fries" loading="lazy"></div><div class="card-body"><h3>Loaded Fries</h3><p>Loaded with chicken, cheese & sauces.</p><span class="price">Rs 849</span></div></div>
-                <div class="food-card" data-time="12 - 18 mins" data-used="Fries, pizza sauce, mozzarella cheese, olives, chicken topping"><div class="card-img"><img src="https://images.unsplash.com/photo-1630384060421-cb20aed8e077?w=500&q=80" alt="Pizza Fries" loading="lazy"></div><div class="card-body"><h3>Pizza Fries</h3><p>Fries topped with pizza sauce & cheese.</p><span class="price">Rs 849</span></div></div>
+                <div class="food-card" data-time="18 - 25 mins" data-used="Pizza dough, tikka chicken chunks, mozzarella cheese, pizza sauce"><div class="card-img"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&q=80" alt="Chicken Tikka Pizza" loading="lazy"></div><div class="card-body"><h3>Chicken Tikka Pizza</h3><p>S Rs 699 | M Rs 1299 | L Rs 1799</p><span class="price">Rs 699 / 1299 / 1799</span></div></div>
+                <div class="food-card" data-time="18 - 25 mins" data-used="Pizza dough, spicy fajita chicken, onions, capsicum, cheese"><div class="card-img"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&q=80" alt="Chicken Fajita Pizza" loading="lazy"></div><div class="card-body"><h3>Chicken Fajita Pizza</h3><p>S Rs 699 | M Rs 1299 | L Rs 1799</p><span class="price">Rs 699 / 1299 / 1799</span></div></div>
+                <div class="food-card" data-time="18 - 25 mins" data-used="Pizza dough, creamy malai boti chicken, mozzarella cheese, herbs"><div class="card-img"><img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=500&q=80" alt="Malai Boti Pizza" loading="lazy"></div><div class="card-body"><h3>Malai Boti Pizza</h3><p>S Rs 699 | M Rs 1299 | L Rs 1799</p><span class="price">Rs 699 / 1299 / 1799</span></div></div>
+                <div class="food-card" data-time="20 - 25 mins" data-used="Pizza dough, loaded meats, cheese, olives, capsicum, special sauce"><div class="card-img"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&q=80" alt="Gana Khana Special Pizza" loading="lazy"></div><div class="card-body"><h3>Gana Khana Special Pizza</h3><p>S Rs 799 | M Rs 1399 | L Rs 1899</p><span class="price">Rs 799 / 1399 / 1899</span></div></div>
             </div>
         </section>
 
-        <!-- 7. WINGS -->
-        <section id="wings" class="menu-section">
+        <!-- 6. SHAWARMA -->
+        <section id="shawarma" class="menu-section">
             <div class="section-banner">
                 <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
                 <div class="banner-divider"></div>
-                <h2 class="banner-title">WINGS</h2>
-                <div class="banner-right"><img src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=500&q=80" alt="Wings" loading="lazy"></div>
+                <h2 class="banner-title">SHAWARMA</h2>
+                <div class="banner-right"><img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=500&q=80" alt="Shawarma" loading="lazy"></div>
             </div>
             <div class="food-grid">
-                <div class="food-card" data-time="12 - 18 mins" data-used="Chicken wings, smoky BBQ glaze, spices"><div class="card-img"><img src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=500&q=80" alt="BBQ Wings" loading="lazy"></div><div class="card-body"><h3>BBQ Wings (6 Pcs)</h3><p>Smoky BBQ glazed chicken wings.</p><span class="price">Rs 699</span></div></div>
-                <div class="food-card" data-time="12 - 18 mins" data-used="Crispy seasoned chicken wings, golden fried"><div class="card-img"><img src="https://images.unsplash.com/photo-1608039755401-742074f0548d?w=500&q=80" alt="Crispy Wings" loading="lazy"></div><div class="card-body"><h3>Crispy Wings (6 Pcs)</h3><p>Golden crunchy fried chicken wings.</p><span class="price">Rs 699</span></div></div>
-                <div class="food-card" data-time="10 - 15 mins" data-used="Seasoned minced chicken nuggets, crispy breadcrumb coating"><div class="card-img"><img src="https://images.unsplash.com/photo-1562967914-608f82629710?w=500&q=80" alt="Nuggets" loading="lazy"></div><div class="card-body"><h3>Nuggets (6 Pcs)</h3><p>Crispy bite-sized chicken nuggets.</p><span class="price">Rs 549</span></div></div>
+                <div class="food-card" data-time="10 - 15 mins" data-used="Pita bread, spiced chicken filling, garlic sauce, veggies"><div class="card-img"><img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=500&q=80" alt="Chicken Shawarma" loading="lazy"></div><div class="card-body"><h3>Chicken Shawarma</h3><p>Classic spiced chicken shawarma.</p><span class="price">Rs 349</span></div></div>
+                <div class="food-card" data-time="10 - 15 mins" data-used="Pita bread, shredded cheese, chicken, garlic & chili sauce"><div class="card-img"><img src="https://images.unsplash.com/photo-1561651823-34feb02250e4?w=500&q=80" alt="Cheese Shawarma" loading="lazy"></div><div class="card-body"><h3>Cheese Shawarma</h3><p>Shawarma loaded with melted cheese.</p><span class="price">Rs 449</span></div></div>
+                <div class="food-card" data-time="12 - 18 mins" data-used="Crispy zinger strips, pita bread, sauces, fresh salad"><div class="card-img"><img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=500&q=80" alt="Zinger Shawarma" loading="lazy"></div><div class="card-body"><h3>Zinger Shawarma</h3><p>Crispy zinger wrap shawarma.</p><span class="price">Rs 499</span></div></div>
+                <div class="food-card" data-time="12 - 18 mins" data-used="Zinger strips, extra cheese, garlic/spicy sauces, pita"><div class="card-img"><img src="https://images.unsplash.com/photo-1561651823-34feb02250e4?w=500&q=80" alt="Zinger Cheese Shawarma" loading="lazy"></div><div class="card-body"><h3>Zinger Cheese Shawarma</h3><p>Crispy zinger with cheesy filling.</p><span class="price">Rs 549</span></div></div>
             </div>
         </section>
 
-        <!-- 8. SANDWICH -->
-        <section id="sandwich" class="menu-section">
-            <div class="section-banner">
-                <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
-                <div class="banner-divider"></div>
-                <h2 class="banner-title">SANDWICH</h2>
-                <div class="banner-right"><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=500&q=80" alt="Sandwich" loading="lazy"></div>
-            </div>
-            <div class="food-grid">
-                <div class="food-card" data-time="15 - 20 mins" data-used="Toasted bread, GK special chicken filling, cheese, sauces"><div class="card-img"><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=500&q=80" alt="GK Special Sandwich" loading="lazy"></div><div class="card-body"><h3>GK Special Sandwich</h3><p>House special toasted sandwich.</p><span class="price">Rs 899</span></div></div>
-                <div class="food-card" data-time="15 - 20 mins" data-used="Grilled chicken, toasted bread, lettuce, mayo"><div class="card-img"><img src="https://images.unsplash.com/photo-1553909489-cd47e0907980?w=500&q=80" alt="Grill Sandwich" loading="lazy"></div><div class="card-body"><h3>Grill Sandwich</h3><p>Grilled chicken sandwich.</p><span class="price">Rs 849</span></div></div>
-                <div class="food-card" data-time="15 - 20 mins" data-used="BBQ chicken, toasted bread, smoky sauce, veggies"><div class="card-img"><img src="https://images.unsplash.com/photo-1539252554453-80ab65ce3586?w=500&q=80" alt="BBQ Sandwich" loading="lazy"></div><div class="card-body"><h3>BBQ Sandwich</h3><p>Smoky BBQ chicken sandwich.</p><span class="price">Rs 849</span></div></div>
-                <div class="food-card" data-time="15 - 20 mins" data-used="Triple-layer bread, chicken, egg, cheese, lettuce, mayo"><div class="card-img"><img src="https://images.unsplash.com/photo-1567234669003-dce7a7a88821?w=500&q=80" alt="Club Sandwich" loading="lazy"></div><div class="card-body"><h3>Club Sandwich</h3><p>Layered classic club sandwich.</p><span class="price">Rs 899</span></div></div>
-                <div class="food-card" data-time="15 - 20 mins" data-used="Crispy chicken fillet, toasted bread, coleslaw/mayo"><div class="card-img"><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=500&q=80" alt="Crispy Sandwich" loading="lazy"></div><div class="card-body"><h3>Crispy Sandwich</h3><p>Crispy chicken fillet sandwich.</p><span class="price">Rs 899</span></div></div>
-                <div class="food-card" data-time="15 - 20 mins" data-used="Chicken, spicy jalapenos, cheese, toasted bread"><div class="card-img"><img src="https://images.unsplash.com/photo-1553909489-cd47e0907980?w=500&q=80" alt="Jalapeno Sandwich" loading="lazy"></div><div class="card-body"><h3>Jalapeno Sandwich</h3><p>Spicy jalapeno chicken sandwich.</p><span class="price">Rs 849</span></div></div>
-            </div>
-        </section>
-
-        <!-- 9. WRAP -->
-        <section id="wrap" class="menu-section">
-            <div class="section-banner">
-                <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
-                <div class="banner-divider"></div>
-                <h2 class="banner-title">WRAP</h2>
-                <div class="banner-right"><img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=500&q=80" alt="Wrap" loading="lazy"></div>
-            </div>
-            <div class="food-grid">
-                <div class="food-card" data-time="12 - 18 mins" data-used="Flatbread wrap, grilled chicken, fresh veggies, garlic/house sauce"><div class="card-img"><img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=500&q=80" alt="Grill Chicken Wrap" loading="lazy"></div><div class="card-body"><h3>Grill Chicken Wrap</h3><p>Grilled chicken wrapped with sauces.</p><span class="price">Rs 899</span></div></div>
-                <div class="food-card" data-time="12 - 18 mins" data-used="Tortilla wrap, spiced chicken, chipotle sauce, veggies"><div class="card-img"><img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=500&q=80" alt="Chapotlay Wrap" loading="lazy"></div><div class="card-body"><h3>Chapotlay Wrap</h3><p>Chipotle flavored chicken wrap.</p><span class="price">Rs 899</span></div></div>
-                <div class="food-card" data-time="12 - 18 mins" data-used="Crispy chicken strips, wrap bread, lettuce, creamy dressing"><div class="card-img"><img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=500&q=80" alt="Crispy Chicken Wrap" loading="lazy"></div><div class="card-body"><h3>Crispy Chicken Wrap</h3><p>Crispy chicken roll wrap.</p><span class="price">Rs 899</span></div></div>
-                <div class="food-card" data-time="12 - 18 mins" data-used="BBQ chicken, wrap bread, onions, smoky BBQ sauce"><div class="card-img"><img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=500&q=80" alt="BBQ Wrap" loading="lazy"></div><div class="card-body"><h3>BBQ Wrap</h3><p>Smoky BBQ chicken wrap.</p><span class="price">Rs 899</span></div></div>
-            </div>
-        </section>
-
-        <!-- 10. PASTA'S -->
+        <!-- 7. PASTA -->
         <section id="pasta" class="menu-section">
             <div class="section-banner">
                 <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
                 <div class="banner-divider"></div>
-                <h2 class="banner-title">PASTA'S</h2>
+                <h2 class="banner-title">PASTA</h2>
                 <div class="banner-right"><img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=500&q=80" alt="Pasta" loading="lazy"></div>
             </div>
             <div class="food-grid">
-                <div class="food-card" data-time="18 - 25 mins" data-used="Penne/fettuccine pasta, chicken chunks, creamy alfredo sauce, parmesan"><div class="card-img"><img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=500&q=80" alt="Chicken Alfredo Pasta" loading="lazy"></div><div class="card-body"><h3>Chicken Alfredo Pasta</h3><p>Creamy chicken alfredo pasta.</p><span class="price">Rs 1049</span></div></div>
-                <div class="food-card" data-time="18 - 22 mins" data-used="Macaroni pasta, rich cheddar & mozzarella cheese sauce, herbs"><div class="card-img"><img src="https://images.unsplash.com/photo-1543339308-43e59d6b73a6?w=500&q=80" alt="Mac N Cheese Pasta" loading="lazy"></div><div class="card-body"><h3>Mac N Cheese Pasta</h3><p>Rich cheesy macaroni pasta.</p><span class="price">Rs 1049</span></div></div>
+                <div class="food-card" data-time="15 - 20 mins" data-used="Penne pasta, chicken, white cream sauce, cheese, herbs"><div class="card-img"><img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=500&q=80" alt="White Sauce Pasta" loading="lazy"></div><div class="card-body"><h3>White Sauce Pasta</h3><p>Creamy Alfredo white sauce pasta.</p><span class="price">Rs 999</span></div></div>
+                <div class="food-card" data-time="15 - 20 mins" data-used="Pasta, chicken, tangy tomato marinara sauce, herbs, cheese"><div class="card-img"><img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=500&q=80" alt="Red Sauce Pasta" loading="lazy"></div><div class="card-body"><h3>Red Sauce Pasta</h3><p>Rich tomato red sauce pasta.</p><span class="price">Rs 899</span></div></div>
+                <div class="food-card" data-time="15 - 20 mins" data-used="Pasta, chicken chunks, baked cheese topping, creamy sauce"><div class="card-img"><img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=500&q=80" alt="Chicken Cheese Pasta" loading="lazy"></div><div class="card-body"><h3>Chicken Cheese Pasta</h3><p>Cheesy baked chicken pasta.</p><span class="price">Rs 1099</span></div></div>
             </div>
         </section>
 
-        <!-- 11. STAKES -->
-        <section id="stakes" class="menu-section">
-            <div class="section-banner">
-                <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
-                <div class="banner-divider"></div>
-                <h2 class="banner-title">STAKES</h2>
-                <div class="banner-right"><img src="https://images.unsplash.com/photo-1558030006-450675393462?w=500&q=80" alt="Stakes" loading="lazy"></div>
-            </div>
-            <div class="food-grid">
-                <div class="food-card" data-time="25 - 30 mins" data-used="Chicken or beef steak, stuffed filling, sides, signature steak sauce"><div class="card-img"><img src="https://images.unsplash.com/photo-1558030006-450675393462?w=500&q=80" alt="Polo Stuff Stake" loading="lazy"></div><div class="card-body"><h3>Polo Stuff Stake</h3><p>Chicken: Rs 1599 | Beef: Rs 2199</p><span class="price">Rs 1599 / 2199</span></div></div>
-                <div class="food-card" data-time="25 - 30 mins" data-used="Stuffed chicken or beef steak, grilled herbs, sides, sauce"><div class="card-img"><img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=500&q=80" alt="Stuff Chicken Stake" loading="lazy"></div><div class="card-body"><h3>Stuff Chicken Stake</h3><p>Chicken: Rs 1599 | Beef: Rs 2199</p><span class="price">Rs 1599 / 2199</span></div></div>
-                <div class="food-card" data-time="25 - 30 mins" data-used="Chicken or beef steak, tarragon herb sauce, grilled sides"><div class="card-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500&q=80" alt="Taragon Stake" loading="lazy"></div><div class="card-body"><h3>Taragon Stake</h3><p>Chicken: Rs 1549 | Beef: Rs 2199</p><span class="price">Rs 1549 / 2199</span></div></div>
-                <div class="food-card" data-time="25 - 30 mins" data-used="Chicken or beef steak, creamy mushroom sauce, sides"><div class="card-img"><img src="https://images.unsplash.com/photo-1558030006-450675393462?w=500&q=80" alt="Mushroom Stake" loading="lazy"></div><div class="card-body"><h3>Mushroom Stake</h3><p>Chicken: Rs 1549 | Beef: Rs 2199</p><span class="price">Rs 1549 / 2199</span></div></div>
-                <div class="food-card" data-time="25 - 30 mins" data-used="Chicken or beef steak, spicy jalapeno sauce, grilled sides"><div class="card-img"><img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=500&q=80" alt="Jalapeno Stake" loading="lazy"></div><div class="card-body"><h3>Jalapeno Stake</h3><p>Chicken: Rs 1549 | Beef: Rs 2199</p><span class="price">Rs 1549 / 2199</span></div></div>
-                <div class="food-card" data-time="25 - 30 mins" data-used="Chicken or beef steak, Moroccan spiced glaze, sides"><div class="card-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500&q=80" alt="Morocan Stake" loading="lazy"></div><div class="card-body"><h3>Morocan Stake</h3><p>Chicken: Rs 1549 | Beef: Rs 2199</p><span class="price">Rs 1549 / 2199</span></div></div>
-            </div>
-        </section>
-
-        <!-- 12. CHINESE -->
+        <!-- 8. CHINESE -->
         <section id="chinese" class="menu-section">
             <div class="section-banner">
                 <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
                 <div class="banner-divider"></div>
                 <h2 class="banner-title">CHINESE</h2>
-                <div class="banner-right"><img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?w=500&q=80" alt="Chinese" loading="lazy"></div>
+                <div class="banner-right"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=500&q=80" alt="Chinese" loading="lazy"></div>
             </div>
             <div class="food-grid">
-                <div class="food-card" data-time="20 - 25 mins" data-used="Chicken cubes, crushed black pepper, capsicum, soy/Chinese sauces, rice"><div class="card-img"><img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?w=500&q=80" alt="Black Paper Chicken" loading="lazy"></div><div class="card-body"><h3>Black Paper Chicken</h3><p>Served with rice.</p><span class="price">Rs 1249</span></div></div>
-                <div class="food-card" data-time="20 - 25 mins" data-used="Chicken, Manchurian gravy, garlic, ginger, spring onion, rice"><div class="card-img"><img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=500&q=80" alt="Chicken Manchurian" loading="lazy"></div><div class="card-body"><h3>Chicken Manchurian</h3><p>Served with rice.</p><span class="price">Rs 1249</span></div></div>
-                <div class="food-card" data-time="20 - 25 mins" data-used="Chicken, tomatoes, bell peppers, onions, tangy sauce, rice"><div class="card-img"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500&q=80" alt="Chicken Shashlik" loading="lazy"></div><div class="card-body"><h3>Chicken Shashlik</h3><p>Served with rice.</p><span class="price">Rs 1249</span></div></div>
-                <div class="food-card" data-time="20 - 25 mins" data-used="Chicken strips, green chillies, spicy dry Chinese sauce, rice"><div class="card-img"><img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=500&q=80" alt="Chicken Chilli Dry" loading="lazy"></div><div class="card-body"><h3>Chicken Chilli Dry</h3><p>Served with rice.</p><span class="price">Rs 1349</span></div></div>
+                <div class="food-card" data-time="18 - 22 mins" data-used="Chicken strips, capsicum, onions, tomatoes, chili-garlic gravy"><div class="card-img"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=500&q=80" alt="Chicken Jalfrezi" loading="lazy"></div><div class="card-body"><h3>Chicken Jalfrezi</h3><p>Savory chicken & veggie jalfrezi.</p><span class="price">Rs 1299</span></div></div>
+                <div class="food-card" data-time="18 - 22 mins" data-used="Chicken cubes, cashew nuts, bell peppers, savory brown sauce"><div class="card-img"><img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?w=500&q=80" alt="Chicken Cashewnut" loading="lazy"></div><div class="card-body"><h3>Chicken Cashewnut</h3><p>Tender chicken with roasted cashews.</p><span class="price">Rs 1399</span></div></div>
+                <div class="food-card" data-time="18 - 22 mins" data-used="Chicken strips, almond slices, crisp vegetables, soy-garlic glaze"><div class="card-img"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=500&q=80" alt="Chicken Almond" loading="lazy"></div><div class="card-body"><h3>Chicken Almond</h3><p>Classic chicken & almond stir-fry.</p><span class="price">Rs 1399</span></div></div>
+                <div class="food-card" data-time="18 - 22 mins" data-used="Chicken pieces, Manchurian sauce, tomato, garlic, soy sauce"><div class="card-img"><img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?w=500&q=80" alt="Chicken Manchurian" loading="lazy"></div><div class="card-body"><h3>Chicken Manchurian</h3><p>Tangy & rich chicken Manchurian.</p><span class="price">Rs 1299</span></div></div>
+                <div class="food-card" data-time="18 - 22 mins" data-used="Chicken strips, green chilies, soy sauce, oyster/savory sauce"><div class="card-img"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=500&q=80" alt="Chicken Chilli Dry" loading="lazy"></div><div class="card-body"><h3>Chicken Chilli Dry</h3><p>Spicy dry chili chicken stir-fry.</p><span class="price">Rs 1399</span></div></div>
+                <div class="food-card" data-time="18 - 22 mins" data-used="Chicken strips, crushed black pepper, soy sauce, bell peppers"><div class="card-img"><img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?w=500&q=80" alt="Black Pepper Chicken" loading="lazy"></div><div class="card-body"><h3>Black Pepper Chicken</h3><p>Peppery wok-tossed chicken.</p><span class="price">Rs 1399</span></div></div>
             </div>
         </section>
 
-        <!-- 13. ROTI / SALAD / RAITA -->
-        <section id="roti-salad" class="menu-section">
+        <!-- 9. RICE -->
+        <section id="rice" class="menu-section">
             <div class="section-banner">
                 <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
                 <div class="banner-divider"></div>
-                <h2 class="banner-title">ROTI / SALAD / RAITA</h2>
-                <div class="banner-right"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=80" alt="Roti and Salad" loading="lazy"></div>
+                <h2 class="banner-title">RICE</h2>
+                <div class="banner-right"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=500&q=80" alt="Rice" loading="lazy"></div>
             </div>
             <div class="food-grid">
-                <div class="food-card" data-time="5 - 10 mins" data-used="Whole wheat flour baked fresh in tandoor"><div class="card-img"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500&q=80" alt="Sada Roti" loading="lazy"></div><div class="card-body"><h3>Plain Tandoori Roti</h3><p>Fresh whole wheat tandoori roti.</p><span class="price">Rs 39</span></div></div>
-                <div class="food-card" data-time="5 - 10 mins" data-used="Fine flour dough baked soft in tandoor"><div class="card-img"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=500&q=80" alt="Sada Nan" loading="lazy"></div><div class="card-body"><h3>Plain Naan</h3><p>Soft freshly baked naan.</p><span class="price">Rs 99</span></div></div>
-                <div class="food-card" data-time="8 - 12 mins" data-used="Tandoori naan brushed with butter and sesame"><div class="card-img"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500&q=80" alt="Roghni Nan" loading="lazy"></div><div class="card-body"><h3>Roghni Naan</h3><p>Buttered sesame naan.</p><span class="price">Rs 199</span></div></div>
-                <div class="food-card" data-time="5 - 8 mins" data-used="Fresh yogurt, cumin, mint seasoning"><div class="card-img"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=80" alt="Raita" loading="lazy"></div><div class="card-body"><h3>Mint Yogurt Raita</h3><p>Fresh seasoned yogurt raita.</p><span class="price">Rs 149</span></div></div>
-                <div class="food-card" data-time="5 - 10 mins" data-used="Cucumber, tomatoes, onion, lettuce, lemon"><div class="card-img"><img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500&q=80" alt="Salad" loading="lazy"></div><div class="card-body"><h3>Salad</h3><p>Fresh green garden salad.</p><span class="price">Rs 149</span></div></div>
-                <div class="food-card" data-time="10 - 15 mins" data-used="Crisp lettuce, croutons, creamy caesar dressing, cheese"><div class="card-img"><img src="https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=500&q=80" alt="Ceaser Salad" loading="lazy"></div><div class="card-body"><h3>Ceaser Salad</h3><p>Classic Caesar salad.</p><span class="price">Rs 599</span></div></div>
-                <div class="food-card" data-time="12 - 16 mins" data-used="Crispy chicken strips, fresh greens, dressing"><div class="card-img"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=80" alt="Crispy Chicken Salad" loading="lazy"></div><div class="card-body"><h3>Crispy Chicken Salad</h3><p>Salad topped with crispy chicken.</p><span class="price">Rs 599</span></div></div>
-                <div class="food-card" data-time="12 - 16 mins" data-used="House special greens, chicken, veggies, signature dressing"><div class="card-img"><img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500&q=80" alt="GK Special Salad" loading="lazy"></div><div class="card-body"><h3>GK Special Salad</h3><p>gana khana special salad.</p><span class="price">Rs 749</span></div></div>
+                <div class="food-card" data-time="15 - 20 mins" data-used="Basmati rice, egg, mixed vegetables, soy sauce, seasoning"><div class="card-img"><img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=500&q=80" alt="Egg Fried Rice" loading="lazy"></div><div class="card-body"><h3>Egg Fried Rice</h3><p>Wok-tossed egg & veggie rice.</p><span class="price">Rs 599</span></div></div>
+                <div class="food-card" data-time="15 - 20 mins" data-used="Basmati rice, chicken, egg, carrots, peas, soy seasoning"><div class="card-img"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500&q=80" alt="Chicken Fried Rice" loading="lazy"></div><div class="card-body"><h3>Chicken Fried Rice</h3><p>Flavorful chicken fried rice.</p><span class="price">Rs 699</span></div></div>
+                <div class="food-card" data-time="20 - 25 mins" data-used="Basmati rice, spicy chicken masala, herbs, aromatic spices"><div class="card-img"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=500&q=80" alt="Chicken Biryani" loading="lazy"></div><div class="card-body"><h3>Chicken Biryani</h3><p>Aromatic spiced chicken biryani.</p><span class="price">Rs 549</span></div></div>
+            </div>
+        </section>
+
+        <!-- 10. FAST FOOD -->
+        <section id="fastfood" class="menu-section">
+            <div class="section-banner">
+                <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
+                <div class="banner-divider"></div>
+                <h2 class="banner-title">FAST FOOD</h2>
+                <div class="banner-right"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500&q=80" alt="Fast Food" loading="lazy"></div>
+            </div>
+            <div class="food-grid">
+                <div class="food-card" data-time="10 - 15 mins" data-used="Fresh potato fries, light salt, crisp golden frying"><div class="card-img"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500&q=80" alt="Plain Fries" loading="lazy"></div><div class="card-body"><h3>Plain Fries</h3><p>Crispy golden french fries.</p><span class="price">Rs 449</span></div></div>
+                <div class="food-card" data-time="10 - 15 mins" data-used="Crispy fries, zesty masala spice blend, seasoning"><div class="card-img"><img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=500&q=80" alt="Masala Fries" loading="lazy"></div><div class="card-body"><h3>Masala Fries</h3><p>Spicy masala dusted fries.</p><span class="price">Rs 499</span></div></div>
+                <div class="food-card" data-time="12 - 18 mins" data-used="Crispy fries, melted cheese sauce, jalapenos/herbs"><div class="card-img"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500&q=80" alt="Cheese Fries" loading="lazy"></div><div class="card-body"><h3>Cheese Fries</h3><p>Fries topped with melted cheese.</p><span class="price">Rs 699</span></div></div>
+                <div class="food-card" data-time="12 - 18 mins" data-used="Fries, chicken chunks, creamy cheese & special sauces"><div class="card-img"><img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=500&q=80" alt="Chicken Cheese Fries" loading="lazy"></div><div class="card-body"><h3>Chicken Cheese Fries</h3><p>Loaded chicken & cheese fries.</p><span class="price">Rs 899</span></div></div>
+                <div class="food-card" data-time="15 - 20 mins" data-used="Crispy chicken pieces, spicy seasoning, golden batter"><div class="card-img"><img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=500&q=80" alt="Crispy Chicken" loading="lazy"></div><div class="card-body"><h3>Crispy Chicken</h3><p>2 Pcs Rs 699 | 4 Pcs Rs 1349</p><span class="price">Rs 699 / 1349</span></div></div>
+                <div class="food-card" data-time="15 - 20 mins" data-used="Chicken wings, crispy coating or spicy glaze"><div class="card-img"><img src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=500&q=80" alt="Crispy / Hot Wings" loading="lazy"></div><div class="card-body"><h3>Crispy / Hot Wings</h3><p>6 Pcs Rs 599 | 12 Pcs Rs 1099</p><span class="price">Rs 599 / 1099</span></div></div>
+                <div class="food-card" data-time="12 - 18 mins" data-used="Minced chicken, breadcrumb coating, golden fried"><div class="card-img"><img src="https://images.unsplash.com/photo-1562967914-608f82629710?w=500&q=80" alt="Chicken Nuggets" loading="lazy"></div><div class="card-body"><h3>Chicken Nuggets</h3><p>6 Pcs crispy chicken nuggets.</p><span class="price">Rs 699</span></div></div>
+            </div>
+        </section>
+
+        <!-- 11. TANDOOR -->
+        <section id="tandoor" class="menu-section">
+            <div class="section-banner">
+                <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
+                <div class="banner-divider"></div>
+                <h2 class="banner-title">TANDOOR</h2>
+                <div class="banner-right"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500&q=80" alt="Tandoor" loading="lazy"></div>
+            </div>
+            <div class="food-grid">
+                <div class="food-card" data-time="6 - 10 mins" data-used="Refined wheat flour, yeast/dough, clay oven baked"><div class="card-img"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500&q=80" alt="Plain Naan" loading="lazy"></div><div class="card-body"><h3>Plain Naan</h3><p>Soft clay-oven baked naan.</p><span class="price">Rs 79</span></div></div>
+                <div class="food-card" data-time="6 - 10 mins" data-used="Tandoori naan, melted butter brushed on top"><div class="card-img"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500&q=80" alt="Butter Naan" loading="lazy"></div><div class="card-body"><h3>Butter Naan</h3><p>Warm naan brushed with butter.</p><span class="price">Rs 129</span></div></div>
+                <div class="food-card" data-time="6 - 10 mins" data-used="Naan dough, chopped garlic, herbs, butter"><div class="card-img"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500&q=80" alt="Garlic Naan" loading="lazy"></div><div class="card-body"><h3>Garlic Naan</h3><p>Aromatic garlic & herb naan.</p><span class="price">Rs 149</span></div></div>
+                <div class="food-card" data-time="6 - 10 mins" data-used="Whole wheat flour, tandoor baked"><div class="card-img"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500&q=80" alt="Roti" loading="lazy"></div><div class="card-body"><h3>Roti</h3><p>Fresh tandoori wheat roti.</p><span class="price">Rs 49</span></div></div>
+                <div class="food-card" data-time="8 - 12 mins" data-used="Whole wheat dough, ghee/butter layers, tandoor baked"><div class="card-img"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500&q=80" alt="Roghni Naan" loading="lazy"></div><div class="card-body"><h3>Roghni Naan</h3><p>Rich & flaky roghni naan.</p><span class="price">Rs 149</span></div></div>
+            </div>
+        </section>
+
+        <!-- 12. SALAD -->
+        <section id="salad" class="menu-section">
+            <div class="section-banner">
+                <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
+                <div class="banner-divider"></div>
+                <h2 class="banner-title">SALAD</h2>
+                <div class="banner-right"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=80" alt="Salad" loading="lazy"></div>
+            </div>
+            <div class="food-grid">
+                <div class="food-card" data-time="8 - 12 mins" data-used="Cucumber, tomatoes, onions, lettuce, lemon & salt"><div class="card-img"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=80" alt="Fresh Salad" loading="lazy"></div><div class="card-body"><h3>Fresh Salad</h3><p>Crisp seasonal garden salad.</p><span class="price">Rs 249</span></div></div>
+                <div class="food-card" data-time="8 - 12 mins" data-used="Fresh yogurt, roasted cumin, mint/coriander, salt"><div class="card-img"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&q=80" alt="Raita" loading="lazy"></div><div class="card-body"><h3>Raita</h3><p>Chilled seasoned yogurt raita.</p><span class="price">Rs 199</span></div></div>
+            </div>
+        </section>
+
+        <!-- 13. DRINKS -->
+        <section id="drinks" class="menu-section">
+            <div class="section-banner">
+                <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
+                <div class="banner-divider"></div>
+                <h2 class="banner-title">DRINKS</h2>
+                <div class="banner-right"><img src="https://images.unsplash.com/photo-1554866585-cd94860890b7?w=500&q=80" alt="Drinks" loading="lazy"></div>
+            </div>
+            <div class="food-grid">
+                <div class="food-card" data-time="2 - 5 mins" data-used="Chilled carbonated soft drink"><div class="card-img"><img src="https://images.unsplash.com/photo-1554866585-cd94860890b7?w=500&q=80" alt="Regular Drink" loading="lazy"></div><div class="card-body"><h3>Regular Drink</h3><p>Chilled soft drink bottle.</p><span class="price">Rs 129</span></div></div>
+                <div class="food-card" data-time="2 - 5 mins" data-used="Chilled carbonated beverage can"><div class="card-img"><img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=500&q=80" alt="Can" loading="lazy"></div><div class="card-body"><h3>Can</h3><p>Ice-cold beverage can.</p><span class="price">Rs 199</span></div></div>
+                <div class="food-card" data-time="2 - 5 mins" data-used="Chilled family size soft drink bottle"><div class="card-img"><img src="https://images.unsplash.com/photo-1554866585-cd94860890b7?w=500&q=80" alt="Jumbo Drink" loading="lazy"></div><div class="card-body"><h3>Jumbo Drink</h3><p>Large family drink bottle.</p><span class="price">Rs 299</span></div></div>
+                <div class="food-card" data-time="2 - 5 mins" data-used="Purified mineral drinking water"><div class="card-img"><img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500&q=80" alt="Water Small" loading="lazy"></div><div class="card-body"><h3>Water (Small)</h3><p>Chilled small mineral water.</p><span class="price">Rs 80</span></div></div>
+                <div class="food-card" data-time="2 - 5 mins" data-used="Purified mineral drinking water"><div class="card-img"><img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500&q=80" alt="Water Large" loading="lazy"></div><div class="card-body"><h3>Water (Large)</h3><p>Chilled large mineral water.</p><span class="price">Rs 120</span></div></div>
             </div>
         </section>
 
@@ -488,21 +348,12 @@
                 <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
                 <div class="banner-divider"></div>
                 <h2 class="banner-title">TEA</h2>
-                <div class="banner-right"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=500&q=80" alt="Tea" loading="lazy"></div>
+                <div class="banner-right"><img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?w=500&q=80" alt="Tea" loading="lazy"></div>
             </div>
             <div class="food-grid">
-                <div class="food-card" data-time="8 - 12 mins" data-used="Strong tea leaves, milk, sugar, slow-brewed for rich flavor"><div class="card-img"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=500&q=80" alt="Karak Tea" loading="lazy"></div><div class="card-body"><h3>Karak Tea</h3><p>Strong slow-brewed milk tea.</p><span class="price">Rs 399</span></div></div>
-                <div class="food-card" data-time="8 - 12 mins" data-used="Green cardamom, tea leaves, milk, sugar"><div class="card-img"><img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=500&q=80" alt="Cardamom Tea" loading="lazy"></div><div class="card-body"><h3>Cardamom Tea</h3><p>Fragrant cardamom-infused hot tea.</p><span class="price">Rs 399</span></div></div>
-                <div class="food-card" data-time="8 - 12 mins" data-used="Pure milk, tea leaves, sugar"><div class="card-img"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=500&q=80" alt="Pure Milk Tea" loading="lazy"></div><div class="card-body"><h3>Pure Milk Tea</h3><p>Rich full-cream brewed milk tea.</p><span class="price">Rs 399</span></div></div>
-                <div class="food-card" data-time="10 - 15 mins" data-used="Smoky clay pot infusion, milk, tea leaves, sugar"><div class="card-img"><img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=500&q=80" alt="Tandoori Tea" loading="lazy"></div><div class="card-body"><h3>Tandoori Tea</h3><p>Smoky clay-pot roasted milk tea.</p><span class="price">Rs 399</span></div></div>
-                <div class="food-card" data-time="8 - 12 mins" data-used="Fresh ginger root, tea leaves, milk, sugar"><div class="card-img"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=500&q=80" alt="Ginger Tea" loading="lazy"></div><div class="card-body"><h3>Ginger Tea</h3><p>Fresh ginger-infused hot tea.</p><span class="price">Rs 399</span></div></div>
-                <div class="food-card" data-time="8 - 12 mins" data-used="Aromatic spices, tea leaves, milk, sugar"><div class="card-img"><img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=500&q=80" alt="Masala Tea" loading="lazy"></div><div class="card-body"><h3>Masala Tea</h3><p>Aromatic spiced milk tea.</p><span class="price">Rs 399</span></div></div>
-                <div class="food-card" data-time="8 - 12 mins" data-used="Coffee shot, tea blend, warm milk"><div class="card-img"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=500&q=80" alt="Coffee Tea" loading="lazy"></div><div class="card-body"><h3>Coffee Tea</h3><p>Coffee blended hot tea.</p><span class="price">Rs 449</span></div></div>
-                <div class="food-card" data-time="8 - 12 mins" data-used="Rich chocolate, tea blend, warm milk"><div class="card-img"><img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=500&q=80" alt="Chocolate Tea" loading="lazy"></div><div class="card-body"><h3>Chocolate Tea</h3><p>Rich chocolate tea.</p><span class="price">Rs 449</span></div></div>
-                <div class="food-card" data-time="12 - 16 mins" data-used="Kashmiri tea leaves, milk, pistachios & almonds"><div class="card-img"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=500&q=80" alt="Kashmiri Tea" loading="lazy"></div><div class="card-body"><h3>Kashmiri Tea</h3><p>Traditional pink Kashmiri tea topped with nuts.</p><span class="price">Rs 549</span></div></div>
-                <div class="food-card" data-time="7 - 10 mins" data-used="Green tea leaves, water, honey or sugar"><div class="card-img"><img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?w=500&q=80" alt="Green Herbal Tea" loading="lazy"></div><div class="card-body"><h3>Green Herbal Tea</h3><p>Refreshing brewed green tea.</p><span class="price">Rs 349</span></div></div>
-                <div class="food-card" data-time="7 - 10 mins" data-used="Peshawari green tea leaves, cardamom, subtle sweetness"><div class="card-img"><img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?w=500&q=80" alt="Peshawari Green Tea" loading="lazy"></div><div class="card-body"><h3>Peshawari Green Tea</h3><p>Traditional Peshawari cardamom green tea.</p><span class="price">Rs 349</span></div></div>
-                <div class="food-card" data-time="7 - 10 mins" data-used="Fresh lemongrass stalks, hot water, light sweetness"><div class="card-img"><img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?w=500&q=80" alt="Lemon Grass" loading="lazy"></div><div class="card-body"><h3>Lemon Grass</h3><p>Aromatic lemon grass tea.</p><span class="price">Rs 349</span></div></div>
+                <div class="food-card" data-time="8 - 12 mins" data-used="Strong tea leaves, milk, sugar, cardamom/spices"><div class="card-img"><img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?w=500&q=80" alt="Doodh Patti" loading="lazy"></div><div class="card-body"><h3>Doodh Patti</h3><p>Rich & creamy milk tea.</p><span class="price">Rs 299</span></div></div>
+                <div class="food-card" data-time="8 - 12 mins" data-used="Green tea leaves, cardamom, hot water, sugar"><div class="card-img"><img src="https://images.unsplash.com/photo-1627435601361-ec25f5b1d0e5?w=500&q=80" alt="Green Tea" loading="lazy"></div><div class="card-body"><h3>Green Tea</h3><p>Soothing traditional green tea.</p><span class="price">Rs 249</span></div></div>
+                <div class="food-card" data-time="8 - 12 mins" data-used="Fresh lemon grass stalks, hot water, honey/sugar"><div class="card-img"><img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?w=500&q=80" alt="Lemon Grass" loading="lazy"></div><div class="card-body"><h3>Lemon Grass</h3><p>Aromatic lemon grass tea.</p><span class="price">Rs 349</span></div></div>
             </div>
         </section>
 
@@ -628,7 +479,7 @@
             </div>
         </section>
 
-        <!-- SINGER & LIVE NIGHTS (Only requested text + Reserve Seat WhatsApp button) -->
+        <!-- SINGER & LIVE NIGHTS -->
         <section id="singer" class="menu-section">
             <div class="section-banner">
                 <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
@@ -650,7 +501,7 @@
             </div>
         </section>
 
-        <!-- REVIEWS -->
+        <!-- REVIEWS SECTION (Review Submission Process + Submitted Reviews) -->
         <section id="reviews" class="menu-section">
             <div class="section-banner">
                 <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
@@ -658,18 +509,63 @@
                 <h2 class="banner-title">REVIEWS</h2>
                 <div class="banner-right"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500&q=80" alt="Reviews" loading="lazy"></div>
             </div>
-            <div class="food-grid">
-                <div class="food-card" data-time="Dine-in & Delivery" data-used="Fresh ingredients, generous portions, live vibe">
-                    <div class="card-body">
-                        <h3>Customer Favorites</h3>
-                        <p>Great taste, family deals, and delivery in DHA Phase 5, M Extension Service Lane Ring Road, Lahore.</p>
-                        <span class="price">@GANAKHANAOFFICIAL</span>
+
+            <div class="info-panel">
+                <div class="panel-box">
+                    <h3><i class="fas fa-pen-nib"></i> Leave a Review</h3>
+                    <p class="panel-subtitle">Share your dining or delivery experience with gana khana. Submitting sends your review directly to WhatsApp and displays it below.</p>
+
+                    <form id="reviewForm" class="custom-form">
+                        <div class="form-group">
+                            <label for="reviewerName">Your Name</label>
+                            <input type="text" id="reviewerName" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reviewRating">Rating</label>
+                            <select id="reviewRating">
+                                <option value="5 Stars (Excellent)">5 Stars — Excellent</option>
+                                <option value="4 Stars (Very Good)">4 Stars — Very Good</option>
+                                <option value="3 Stars (Good)">3 Stars — Good</option>
+                                <option value="2 Stars (Fair)">2 Stars — Fair</option>
+                                <option value="1 Star (Poor)">1 Star — Poor</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reviewMessage">Your Review</label>
+                            <textarea id="reviewMessage" rows="3" placeholder="Write your feedback about food, service, or live music..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="whatsapp-action-btn">
+                            <i class="fab fa-whatsapp"></i> Submit Review on WhatsApp
+                        </button>
+                    </form>
+                </div>
+
+                <div class="panel-box">
+                    <h3><i class="fas fa-comments"></i> Recent Customer Reviews</h3>
+                    <div class="reviews-list" id="reviewsList">
+                        <div class="review-entry">
+                            <div class="review-top">
+                                <strong>Bilal Ahmed</strong>
+                                <span class="review-stars"><i class="fas fa-star"></i> 5 Stars</span>
+                            </div>
+                            <p>Fresh karahi, crispy burgers, and great live music vibes in DHA Phase 5.</p>
+                        </div>
+                        <div class="review-entry">
+                            <div class="review-top">
+                                <strong>Ayesha Tariq</strong>
+                                <span class="review-stars"><i class="fas fa-star"></i> 5 Stars</span>
+                            </div>
+                            <p>Timely delivery and awesome family deals. Highly recommended for weekend nights.</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ABOUT -->
+        <!-- ABOUT SECTION (Restaurant Information + WhatsApp Complaint Process) -->
         <section id="about" class="menu-section">
             <div class="section-banner">
                 <div class="banner-left"><img src="logo.png" alt="gana khana"></div>
@@ -677,22 +573,78 @@
                 <h2 class="banner-title">ABOUT gana khana</h2>
                 <div class="banner-right"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=500&q=80" alt="About gana khana" loading="lazy"></div>
             </div>
-            <div class="food-grid">
-                <div class="food-card" data-time="Open Daily" data-used="DHA Phase 5, M Extension Service Lane Ring Road, Lahore">
-                    <div class="card-body">
-                        <h3>Location & Contact</h3>
-                        <p>DHA Phase 5, M Extension Service Lane Ring Road, Lahore • Contact: 0321-8405690</p>
-                        <span class="price">Rs 50 / km Delivery</span>
-                    </div>
+
+            <div class="info-panel">
+                <div class="panel-box about-details-box">
+                    <h3><i class="fas fa-store"></i> Restaurant Information</h3>
+                    <ul class="about-info-list">
+                        <li>
+                            <strong><i class="fas fa-map-marker-alt"></i> Location:</strong>
+                            <span>DHA Phase 5, M Extension Service Lane Ring Road, Lahore</span>
+                        </li>
+                        <li>
+                            <strong><i class="fas fa-phone-alt"></i> Contact / WhatsApp:</strong>
+                            <span>0321-8405690</span>
+                        </li>
+                        <li>
+                            <strong><i class="far fa-clock"></i> Opening Hours:</strong>
+                            <span>Mon–Thu & Sun: 12:00 PM – 2:00 AM | Fri: 2:00 PM – 3:00 AM | Sat: 12:00 PM – 3:00 AM</span>
+                        </li>
+                        <li>
+                            <strong><i class="fas fa-microphone-alt"></i> Live Singer Timing:</strong>
+                            <span>7:00 PM – 2:00 AM (Monday to Sunday)</span>
+                        </li>
+                        <li>
+                            <strong><i class="fas fa-motorcycle"></i> Delivery Charges:</strong>
+                            <span>Rs 50 per km</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="panel-box">
+                    <h3><i class="fas fa-exclamation-circle"></i> Register a Complaint on WhatsApp</h3>
+                    <p class="panel-subtitle">Facing an issue with your order, delivery, or service? Fill out the details below to register your complaint directly on WhatsApp.</p>
+
+                    <form id="complaintForm" class="custom-form">
+                        <div class="form-group">
+                            <label for="complainantName">Your Name</label>
+                            <input type="text" id="complainantName" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="complainantPhone">Contact Number</label>
+                            <input type="tel" id="complainantPhone" placeholder="e.g. 0300-1234567" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="complaintType">Complaint Category</label>
+                            <select id="complaintType">
+                                <option value="Food Quality / Taste">Food Quality / Taste</option>
+                                <option value="Delivery Delay / Rider">Delivery Delay / Rider</option>
+                                <option value="Missing or Wrong Item">Missing or Wrong Item</option>
+                                <option value="Dine-in / Seating / Music">Dine-in / Seating / Music</option>
+                                <option value="Billing / Other">Billing / Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="complaintDetails">Complaint Details</label>
+                            <textarea id="complaintDetails" rows="3" placeholder="Describe your complaint clearly (include order details if applicable)..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="complaint-btn">
+                            <i class="fab fa-whatsapp"></i> Register Complaint on WhatsApp
+                        </button>
+                    </form>
                 </div>
             </div>
         </section>
 
     </main>
 
-    <!-- Small Floating Detail Window -->
+    <!-- Small Floating Detail Window (Menu Items Only) -->
     <div class="mini-window" id="miniDetailWindow" role="dialog" aria-live="polite">
-        <button class="mini-close-btn" id="closeMiniWindow" aria-label="Close">&times;</button>
+        <button type="button" class="mini-close-btn" id="closeMiniWindow" aria-label="Close">&times;</button>
         <div class="mini-img-wrap">
             <img src="" alt="" id="miniImg">
         </div>
@@ -725,7 +677,7 @@
         </div>
     </div>
 
-    <button id="scrollTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+    <button type="button" id="scrollTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
 
     <!-- Cart Drawer -->
     <div class="cart-overlay" id="cartOverlay"></div>
@@ -735,7 +687,7 @@
                 <h3><i class="fas fa-shopping-bag"></i> Your Order Cart</h3>
                 <p>گانا کھانا • Delivery: Rs 50 / km</p>
             </div>
-            <button class="close-btn" id="closeCartBtn" aria-label="Close Cart">&times;</button>
+            <button type="button" class="close-btn" id="closeCartBtn" aria-label="Close Cart">&times;</button>
         </div>
 
         <div class="cart-items" id="cartItemsContainer">
