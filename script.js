@@ -1,5 +1,14 @@
 const WHATSAPP_NUMBER = '923218405690';
 
+function openWhatsApp(message) {
+    const cleanPhone = String(WHATSAPP_NUMBER).replace(/\D/g, '');
+    const url = `https://api.whatsapp.com/send?phone=${cleanPhone}&text=${encodeURIComponent(message)}`;
+    const win = window.open(url, '_blank', 'noopener,noreferrer');
+    if (!win) {
+        window.location.href = url;
+    }
+}
+
 // ================= 1. SIDE DRAWER (THREE LINES MENU) =================
 const menuToggle = document.getElementById('menuToggle');
 const sideDrawer = document.getElementById('sideDrawer');
@@ -180,7 +189,7 @@ if (reviewForm && reviewsList) {
             `Review: ${messageText}`
         ].join('\n');
 
-        window.open(`[https://wa.me/$](https://wa.me/$){WHATSAPP_NUMBER}?text=${encodeURIComponent(waMessage)}`, '_blank');
+        openWhatsApp(waMessage);
         reviewForm.reset();
     });
 }
@@ -208,7 +217,7 @@ if (complaintForm) {
             `Details: ${details}`
         ].join('\n');
 
-        window.open(`[https://wa.me/$](https://wa.me/$){WHATSAPP_NUMBER}?text=${encodeURIComponent(waMessage)}`, '_blank');
+        openWhatsApp(waMessage);
         complaintForm.reset();
     });
 }
@@ -539,8 +548,7 @@ if (whatsappOrderBtn) {
             `Grand Total: Rs ${grandTotal}`
         ].join('\n');
 
-        const url = `[https://wa.me/$](https://wa.me/$){WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
-        window.open(url, '_blank');
+        openWhatsApp(message);
     });
 }
 
