@@ -75,6 +75,12 @@ function filterMenu(query) {
     const allSections = document.querySelectorAll('.menu-section');
 
     allSections.forEach(section => {
+        if (section.id === 'singer') {
+            const text = section.innerText.toLowerCase();
+            section.style.display = (!query || text.includes(query)) ? 'block' : 'none';
+            return;
+        }
+
         const cards = section.querySelectorAll('.food-card');
         let visibleCount = 0;
 
@@ -288,7 +294,7 @@ function renderCart() {
     cartTotalEl.innerText = `Rs ${grandTotal}`;
 
     if (cart.length === 0) {
-        cartItemsContainer.innerHTML = '<p class="cart-empty">Abhi cart khali hai. Kisi item par click kar ke add karein.</p>';
+        cartItemsContainer.innerHTML = '<p class="cart-empty">Your cart is currently empty. Click on any menu item to add it.</p>';
         return;
     }
 
@@ -456,7 +462,7 @@ if (whatsappOrderBtn) {
         });
 
         const message = [
-            'Assalam-o-Alaikum Gana Khana,',
+            'Hello Gana Khana,',
             'New Order Bill:',
             ...itemLines,
             '----------------------',
